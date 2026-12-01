@@ -1,0 +1,9 @@
+{
+  "name": "aad1tyaaaaa/renovate-composer-prerelease-repro",
+  "description": "Minimal reproduction: Renovate's composer versioning drops prereleases that the allowedVersions range includes",
+  "type": "project",
+  "minimum-stability": "alpha",
+  "require": {
+    "twig/twig": "4.0.0-alpha1"
+  }
+}
